@@ -1,0 +1,22 @@
+# Docker
+.dockerignore
+
+# データファイル
+app/data/notes.json
+app/uploads/*
+!app/uploads/.htaccess
+
+# ただし、ディレクトリ自体は保持
+!app/data/.gitkeep
+!app/uploads/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+

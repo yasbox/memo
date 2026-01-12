@@ -3,7 +3,7 @@
 define('DATA_DIR', __DIR__ . '/../data/');
 define('UPLOADS_DIR', __DIR__ . '/../uploads/');
 define('NOTES_FILE', DATA_DIR . 'notes.json');
-define('MAX_FILE_SIZE', 10 * 1024 * 1024); // 10MB
+define('MAX_FILE_SIZE', 1024 * 1024 * 1024); // 1GB
 
 // 禁止されたMIMEタイプ（セキュリティのため）
 define('FORBIDDEN_MIME_TYPES', [

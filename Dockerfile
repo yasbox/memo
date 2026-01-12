@@ -8,8 +8,8 @@ RUN a2enmod auth_basic
 RUN docker-php-ext-install fileinfo
 
 # PHPのアップロード設定を変更
-RUN echo "upload_max_filesize = 10M" >> /usr/local/etc/php/conf.d/uploads.ini
-RUN echo "post_max_size = 12M" >> /usr/local/etc/php/conf.d/uploads.ini
+RUN echo "upload_max_filesize = 1G" >> /usr/local/etc/php/conf.d/uploads.ini
+RUN echo "post_max_size = 1024M" >> /usr/local/etc/php/conf.d/uploads.ini
 RUN echo "max_file_uploads = 20" >> /usr/local/etc/php/conf.d/uploads.ini
 
 # Apacheのドキュメントルートを設定
